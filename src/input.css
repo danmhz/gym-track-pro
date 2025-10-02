@@ -1,0 +1,7 @@
+/* 1. Directivas de Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 2. Opcional: Aquí puedes añadir tu CSS personalizado, si lo necesitas */
+/* Por ejemplo: .btn-custom { @apply bg-blue-600 text-white font-bold py-2 px-4 rounded; } */
